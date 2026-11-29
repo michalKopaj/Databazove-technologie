@@ -1,7 +1,7 @@
 \set ON_ERROR_STOP on
 \encoding UTF8
 
-DROP SCHEMA IF EXISTS bronze CASCADE;
+DROP SCHEMA IF EXISTS bronze;
 CREATE SCHEMA bronze;
 
 CREATE TABLE bronze.categories (

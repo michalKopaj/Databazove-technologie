@@ -1,7 +1,7 @@
 \set ON_ERROR_STOP on
 \encoding UTF8
 
-DROP SCHEMA IF EXISTS gold CASCADE;
+DROP SCHEMA IF EXISTS gold;
 CREATE SCHEMA gold;
 
 CREATE TABLE gold.dim_date (

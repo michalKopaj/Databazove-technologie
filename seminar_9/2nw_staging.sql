@@ -1,7 +1,7 @@
 \set ON_ERROR_STOP on
 \encoding UTF8
 
-DROP SCHEMA IF EXISTS silver CASCADE;
+DROP SCHEMA IF EXISTS silver;
 CREATE SCHEMA silver;
 CREATE VIEW silver.stg_categories AS
 SELECT
